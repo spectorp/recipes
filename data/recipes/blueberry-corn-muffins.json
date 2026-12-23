@@ -1,0 +1,40 @@
+{
+  "id": "blueberry-corn-muffins",
+  "title": "Blueberry Corn Muffins",
+  "categories": {
+    "method": ["baking"],
+    "diet": ["vegetarian", "pescatarian", "nut free"],
+    "meal": ["breakfast"],
+    "season": [],
+    "cuisine": [],
+    "main_ingredient": []
+  },
+  "tags": [],
+  "servings": 12,
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 40,
+  "ingredients": [
+    { "id": "i1", "name": "butter", "amount": 113, "unit": "g", "notes": "1/2 cup (8 tablespoons), melted and slightly cooled, plus more for greasing" },
+    { "id": "i2", "name": "yellow cornmeal", "amount": 155, "unit": "g", "notes": "1 cup, about 155 grams (weight will vary by brand), medium- or fine-grain" },
+    { "id": "i3", "name": "all-purpose flour", "amount": 120, "unit": "g", "notes": "1 cup" },
+    { "id": "i4", "name": "lemon, zested", "amount": 1, "unit": null, "notes": "optional" },
+    { "id": "i5", "name": "baking powder", "amount": 2, "unit": "tsp" },
+    { "id": "i6", "name": "baking soda", "amount": 0.5, "unit": "tsp" },
+    { "id": "i7", "name": "kosher salt", "amount": 0.5, "unit": "tsp", "notes": "such as Diamond Crystal (or 1/4 teaspoon fine salt)" },
+    { "id": "i8", "name": "whole milk", "amount": 240, "unit": "ml", "notes": "1 cup" },
+    { "id": "i9", "name": "large egg", "amount": 1, "unit": null },
+    { "id": "i10", "name": "packed brown sugar", "amount": 110, "unit": "g", "notes": "1/2 packed cup, light or dark" },
+    { "id": "i11", "name": "blueberries", "amount": 280, "unit": "g", "notes": "2 cups, fresh or frozen" }
+  ],
+  "steps": [
+    { "id": "s1", "text": "Heat oven to 400 degrees. Generously grease a standard-size muffin tin with butter or coat with cooking spray." },
+    { "id": "s2", "text": "In a medium bowl, whisk together cornmeal, flour, lemon zest (if using), baking powder, baking soda and salt. In a large bowl, whisk together butter, milk, egg and sugar until smooth. Gradually add the dry ingredients to the wet ingredients, whisking until just combined. Let the batter rest at room temperature for 10 minutes. Stir in the blueberries (do not thaw if using frozen berries; add them directly from the freezer)." },
+    { "id": "s3", "text": "Scoop the batter evenly into the muffin tin. Bake until the muffins are golden and a toothpick inserted into the center comes out clean, 18 to 20 minutes. Cool in the pan for 5 minutes, then remove to a wire rack to cool further. Serve warm or at room temperature. Store refrigerated in a paper towel-lined, airtight container for up to 3 days. Or, freeze for up to 3 months and thaw at room temperature." }
+  ],
+  "attribution": {
+    "name": "Melissa Knific",
+    "url": "https://cooking.nytimes.com/recipes/1025910-blueberry-corn-muffins"
+  },
+  "created_at": "2026-12-23T03:38:39Z",
+  "updated_at": "2026-12-23T03:38:39Z"
+}
